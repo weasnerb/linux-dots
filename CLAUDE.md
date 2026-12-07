@@ -50,6 +50,7 @@ The legacy hyprlang `.conf` files were removed; config is now Lua (`hl.*` API).
 
 ## Other configs
 
+- Claude Code (`src/.claude/`): only `settings.json` and `statusline.sh`, each linked as a file because the installer links children of a dot-directory individually. `~/.claude` itself must stay a real directory (credentials, history, per-project memory). If `/config` or `/model` ever leaves `~/.claude/settings.json` as a regular file instead of a symlink, copy its changes into the repo and re-link it.
 - Neovim (`src/.config/nvim/`): entry `init.lua` requires `lua/main` (`set`, `remap`, `package-manager`), with per-plugin setup in `after/plugin/`. `lazy-lock.json` is gitignored.
 - wal templates in `src/.config/wal/templates/` generate colors for GTK3 (waybar imports it), fuzzel, hyprpaper, hypr and hyprlock.
 - `.zshrc` lazy-loads nvm via stub functions (sourcing it eagerly cost ~520 ms per shell).

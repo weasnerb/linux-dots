@@ -1,0 +1,9 @@
+{
+  "theme": "dark-daltonized",
+  "tui": "fullscreen",
+  "model": "opus",
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh"
+  }
+}
