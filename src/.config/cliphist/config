@@ -1,0 +1,11 @@
+# cliphist settings, read by both `cliphist store` (cliphist.service) and the
+# Super+V picker (hypr/scripts/clipboard.sh). Format: one "<flag> <value>" per line.
+
+# Keep history in RAM only: /run/user/<uid> is a tmpfs that is wiped at logout,
+# reboot, crash or power loss, so copied passwords and personal data never
+# persist on disk. (The default, ~/.cache/cliphist/db, survived reboots.)
+# Literal path because cliphist doesn't expand variables; assumes uid 1000.
+db-path /run/user/1000/cliphist.db
+
+# Oldest entries fall off after this many (default 750).
+max-items 100
