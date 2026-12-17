@@ -7,6 +7,7 @@ Files and folders in the `src` directory map to `$HOME`:
 - `src/.zshrc` is symlinked to `$HOME/.zshrc`
 - `src/.config/hypr` is symlinked to `$HOME/.config/hypr`
 - `src/.config/systemd/user/...` files are symlinked into `$HOME/.config/systemd/user/` **one file at a time**, because that directory also holds systemd's own enablement links
+- `src/.claude/settings.json` and `statusline.sh` are symlinked into `$HOME/.claude/` one file at a time too, since that directory also holds Claude Code's login, history and sessions
 
 ## Install
 
@@ -61,6 +62,7 @@ This removes the symlinks the installer made and restores any `.bak` backups.
 | `systemd/user/`, `uwsm/env` | Session services and environment for uwsm |
 | `wal/templates/` | pywal templates for GTK3/waybar, fuzzel, hyprpaper and Hyprland colors |
 | `alacritty/`, `nvim/`, `../.zshrc` | Terminal, editor and shell |
+| `../.claude/` | Claude Code settings and status line (`statusline.sh` needs `jq`) |
 
 ### Waybar modules
 
